@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CEICO//Seminars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CEICO seminar
+X-WR-TIMEZONE:Europe/Prague
+BEGIN:VTIMEZONE
+TZID:Europe/Prague
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-09-claire-rigouzzo@ceico.cz
+DTSTAMP:20261205T040425Z
+DTSTART;TZID=Europe/Prague:20261210T113000
+DTEND;TZID=Europe/Prague:20261210T123000
+SUMMARY:Cosmo: Claire Rigouzzo – New tests of parity violation in the ear
+ ly universe: CMB polarisation experiment and calibration
+LOCATION:Seminar room 1.32\, Solid21
+DESCRIPTION:Claire Rigouzzo (KU Leuven\, Belgium)\n\nNew tests of parity vi
+ olation in the early universe: CMB polarisation experiment and calibration
+ \n\nPrecise polarization measurements of the Cosmic Microwave Background (
+ CMB) provide an opportunity to rigorously test the standard cosmological m
+ odel. The correlation between E and B modes\, indicative of cosmic birefri
+ ngence\, is expected to arise from parity-violating physics in the Univers
+ e. However\, detecting these EB correlations remains extremely challenging
+  as it demands exceptionally precise polarization calibration of observati
+ onal instruments. In this talk\, I will present a novel calibration method
+  for CMB polarimeters that circumvents the need for external polarized sou
+ rces or self-calibration techniques. By cross-correlating data from two in
+ struments observing the same region of the sky\, we demonstrate that the d
+ ifference between their misalignment angles can be resolved with data only
+ \, in a model independent-way. Using the flagship of calibration implement
+ ed in the Small Aperture Telescope (SAT) of Simons\, we can precisely cali
+ brate a wide range of experiment. As a proof of concept\, we show that usi
+ ng this new calibration methods allows us to calibrate the Large Aperture 
+ Telescope (LAT) and Planck. This can be then be used to constrain parity-v
+ iolation\, whether it be cosmic birefringence or primordial EB power spect
+ rum.\n\nhttps://www.ceico.cz/seminars/archive/2026/#2026-12-09-claire-rigo
+ uzzo
+URL:https://www.ceico.cz/seminars/archive/2026/#2026-12-09-claire-rigouzzo
+END:VEVENT
+END:VCALENDAR
+

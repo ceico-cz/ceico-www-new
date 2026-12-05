@@ -1,0 +1,298 @@
+{
+ "/": {
+  "hash": "a48b69af47813c42",
+  "lastmod": "2026-12-03"
+ },
+ "/contacts/info/": {
+  "hash": "35911c5003a84ede",
+  "lastmod": "2026-12-01"
+ },
+ "/funding/": {
+  "hash": "2d39124206fab025",
+  "lastmod": "2026-12-01"
+ },
+ "/get-here/map/": {
+  "hash": "5585a6ff98c92dca",
+  "lastmod": "2026-12-01"
+ },
+ "/jobs/": {
+  "hash": "d0998ddbfbb87504",
+  "lastmod": "2026-12-01"
+ },
+ "/research/": {
+  "hash": "259537cc520204bc",
+  "lastmod": "2026-12-01"
+ },
+ "/research/cosmology/": {
+  "hash": "0951b870447bf80e",
+  "lastmod": "2026-12-03"
+ },
+ "/research/instrumentation-observations/": {
+  "hash": "bc8364d9cabc617c",
+  "lastmod": "2026-12-01"
+ },
+ "/research/string-theory/": {
+  "hash": "f132679f6293d202",
+  "lastmod": "2026-12-01"
+ },
+ "/research/theory-of-gravity/": {
+  "hash": "2eac678d44347b21",
+  "lastmod": "2026-12-01"
+ },
+ "/seminars/": {
+  "hash": "c98c7b88635ccc81",
+  "lastmod": "2026-12-03"
+ },
+ "/seminars/archive/": {
+  "hash": "db373a525081a51a",
+  "lastmod": "2026-12-03"
+ },
+ "/seminars/archive/2016/": {
+  "hash": "fac7313108a2b134",
+  "lastmod": "2026-12-01"
+ },
+ "/seminars/archive/2017/": {
+  "hash": "dcec0562a216eb23",
+  "lastmod": "2026-12-01"
+ },
+ "/seminars/archive/2018/": {
+  "hash": "c4f01f75699befc7",
+  "lastmod": "2026-12-01"
+ },
+ "/seminars/archive/2019/": {
+  "hash": "69034828dd9cd582",
+  "lastmod": "2026-12-03"
+ },
+ "/seminars/archive/2020/": {
+  "hash": "117133dd63205202",
+  "lastmod": "2026-12-03"
+ },
+ "/seminars/archive/2021/": {
+  "hash": "ff8ad44c6c01762a",
+  "lastmod": "2026-12-03"
+ },
+ "/seminars/archive/2022/": {
+  "hash": "cf123dbc3c52f62b",
+  "lastmod": "2026-12-01"
+ },
+ "/seminars/archive/2023/": {
+  "hash": "44a60270c056d4dd",
+  "lastmod": "2026-12-01"
+ },
+ "/seminars/archive/2024/": {
+  "hash": "777dc22de206dc24",
+  "lastmod": "2026-12-03"
+ },
+ "/seminars/archive/2025/": {
+  "hash": "06895bf2a1ed453c",
+  "lastmod": "2026-12-01"
+ },
+ "/seminars/archive/2026/": {
+  "hash": "3a344ae3edb36211",
+  "lastmod": "2026-12-03"
+ },
+ "/team/": {
+  "hash": "efbfef068a04ccd8",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/alberto-galvez-urena/": {
+  "hash": "fb1fc2f797aaa2b5",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/ankit-kumar/": {
+  "hash": "87a240145242bbd2",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/christian-northe/": {
+  "hash": "30f7c31fcffdbdb3",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/erick-munive-villa/": {
+  "hash": "9e66b73adacbcd7d",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/georgios-antoniou/": {
+  "hash": "5bbd59e73397f9f5",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/humberto-gomez-zuniga/": {
+  "hash": "b06b4f232e563338",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/jacob-michael-leedom/": {
+  "hash": "817d72f6a297d37b",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/jakub-vosmera/": {
+  "hash": "27605cda9a8cfd46",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/jessica-nayely-lopez-sanchez/": {
+  "hash": "3a01e6dbc79000cb",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/justin-christopher-feng/": {
+  "hash": "296740ef8303626d",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/matej-kudrna/": {
+  "hash": "22ab66c67d2b1fee",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/matthew-elley/": {
+  "hash": "f3f49ae997927d1a",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/nicolas-agenor-loayza-romero/": {
+  "hash": "9d6650092bdc22f1",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/oyvind-christiansen/": {
+  "hash": "d6784809e8796e28",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/panagiotis-giannadakis/": {
+  "hash": "ea9c34245d7aefb9",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/paola-carolina-moreira-delgado/": {
+  "hash": "0557d97f5ef05171",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/petr-vasko/": {
+  "hash": "c63f596640858396",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/renann-lipinski-jusinskas/": {
+  "hash": "04c7a331cdf221c4",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/rodrigo-calderon-bruni/": {
+  "hash": "b9ca4c05cc4e8a70",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/sankarshana-srinivasan/": {
+  "hash": "d0abc89559ba6abe",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/sitender-kashyap/": {
+  "hash": "744a46ed36384bc0",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/tomas-prochazka/": {
+  "hash": "7d6a489cb1cd350d",
+  "lastmod": "2026-12-01"
+ },
+ "/team/postdocs/valentina-danieli/": {
+  "hash": "287536356f763bc6",
+  "lastmod": "2026-12-01"
+ },
+ "/team/researchers/alexander-vikman/": {
+  "hash": "d9d97974f458d46f",
+  "lastmod": "2026-12-01"
+ },
+ "/team/researchers/asen-christov/": {
+  "hash": "3205421c267e16cf",
+  "lastmod": "2026-12-01"
+ },
+ "/team/researchers/constantinos-skordis/": {
+  "hash": "dcc4cf200b585161",
+  "lastmod": "2026-12-01"
+ },
+ "/team/researchers/federico-urban/": {
+  "hash": "3f52906f45254722",
+  "lastmod": "2026-12-01"
+ },
+ "/team/researchers/ignacy-sawicki/": {
+  "hash": "0e8225eea994fe99",
+  "lastmod": "2026-12-01"
+ },
+ "/team/researchers/ippocratis-saltas/": {
+  "hash": "7c31cb8d375964e3",
+  "lastmod": "2026-12-01"
+ },
+ "/team/researchers/joris-raeymaekers/": {
+  "hash": "de48f7276148739b",
+  "lastmod": "2026-12-01"
+ },
+ "/team/researchers/martin-schnabl/": {
+  "hash": "bc97ae05dcf00dc4",
+  "lastmod": "2026-12-01"
+ },
+ "/team/researchers/michael-prouza/": {
+  "hash": "d6bf88f8af14745b",
+  "lastmod": "2026-12-01"
+ },
+ "/team/researchers/petr-horava/": {
+  "hash": "7a156df67b1776e0",
+  "lastmod": "2026-12-01"
+ },
+ "/team/researchers/sergey-karpov/": {
+  "hash": "08fb9d28f9c3567d",
+  "lastmod": "2026-12-01"
+ },
+ "/team/researchers/theodore-erler/": {
+  "hash": "083e1963a933cedd",
+  "lastmod": "2026-12-01"
+ },
+ "/team/students/andrea-de-marco/": {
+  "hash": "c55c4a003fb858bc",
+  "lastmod": "2026-12-01"
+ },
+ "/team/students/anna-morozova/": {
+  "hash": "69d3e6f684f4882d",
+  "lastmod": "2026-12-01"
+ },
+ "/team/students/atabak-fathe-jalali/": {
+  "hash": "be3bd89c4ac1dd21",
+  "lastmod": "2026-12-01"
+ },
+ "/team/students/bhardwaj/": {
+  "hash": "c79e61773b1ddfdf",
+  "lastmod": "2026-12-01"
+ },
+ "/team/students/david-vokrouhlicky/": {
+  "hash": "58dea73e6dad2f61",
+  "lastmod": "2026-12-01"
+ },
+ "/team/students/emanuele-guardati/": {
+  "hash": "7117b7ffa596c21e",
+  "lastmod": "2026-12-01"
+ },
+ "/team/students/emilia-anna-szymanska/": {
+  "hash": "87c7a76ece48f383",
+  "lastmod": "2026-12-01"
+ },
+ "/team/students/martin-smid/": {
+  "hash": "d19f4b63bda9f1d8",
+  "lastmod": "2026-12-01"
+ },
+ "/team/students/orestis-sarras/": {
+  "hash": "ac8bc7a6ab0a2bc8",
+  "lastmod": "2026-12-01"
+ },
+ "/team/students/riccardo-poletti/": {
+  "hash": "f33d96df81024bb6",
+  "lastmod": "2026-12-01"
+ },
+ "/team/students/shayoni-panja/": {
+  "hash": "ef2ebd77749c38f8",
+  "lastmod": "2026-12-01"
+ },
+ "/team/students/shota-khetsuriani/": {
+  "hash": "19c6482d3b52422e",
+  "lastmod": "2026-12-01"
+ },
+ "/team/students/vinicius-bernardes-da-silva/": {
+  "hash": "fdcf19d321d7d718",
+  "lastmod": "2026-12-01"
+ },
+ "/team/technicians/josef-dvoracek/": {
+  "hash": "081c83cd7a3f9a5f",
+  "lastmod": "2026-12-01"
+ },
+ "/team/technicians/tomas-havel/": {
+  "hash": "f368606be1b3d49f",
+  "lastmod": "2026-12-01"
+ }
+}
